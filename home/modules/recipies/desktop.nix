@@ -19,13 +19,15 @@
     ../apps/music-discord-rpc.nix
     ../apps/gimp.nix
     ../apps/identity.nix
+    ../apps/inkscape.nix
     ../apps/folio.nix
     ../apps/wxmaxima.nix
     ../apps/anydesk.nix
     ../apps/zoom.nix
     ../apps/geogebra.nix
     ../apps/zettlr.nix
-    ../apps/typora.nix
+    ../apps/obsidian.nix
+    # ../apps/typora.nix
     ../apps/zathura.nix
     ../apps/gstreamer.nix
     ../apps/resources.nix
