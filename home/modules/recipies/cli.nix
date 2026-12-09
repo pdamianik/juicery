@@ -5,5 +5,6 @@
     ../apps/curl.nix
     ../apps/htop.nix
     ../apps/btop.nix
+    ../apps/man.nix
   ];
 }
