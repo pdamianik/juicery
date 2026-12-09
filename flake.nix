@@ -65,6 +65,7 @@
           allowUnfree = true;
           permittedInsecurePackages = [
             "electron-38.8.4"
+            "clion-2026.2.4.1"
           ];
         };
       };
